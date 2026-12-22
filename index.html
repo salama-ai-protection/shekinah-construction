@@ -21,10 +21,24 @@
 
 /* Galerie de photographies par projet */
 .portfolio-card{cursor:pointer;transition:transform .2s,box-shadow .2s}.portfolio-card:hover{transform:translateY(-3px);box-shadow:0 14px 35px #102a3a25}.portfolio-card:focus-visible{outline:3px solid var(--teal);outline-offset:3px}.gallery-hint{display:block;color:var(--teal);font-size:13px;font-weight:750;margin-top:8px}.gallery-overlay[hidden]{display:none!important}.gallery-overlay{position:fixed;inset:0;background:#071a25ef;z-index:9999;display:flex;align-items:center;justify-content:center;padding:22px}.gallery-dialog{width:min(980px,100%);color:#fff}.gallery-top{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:10px}.gallery-top h2{font-size:clamp(18px,3vw,26px);margin:0;color:#fff}.gallery-close,.gallery-nav{border:1px solid #ffffff55;background:#ffffff18;color:#fff;border-radius:9px;cursor:pointer;padding:9px 15px}.gallery-frame{display:flex;align-items:center;justify-content:center;gap:10px}.gallery-frame img{display:block;max-width:calc(100% - 120px);max-height:70vh;object-fit:contain;border-radius:9px}.gallery-caption{text-align:center;color:#d4e4e5;margin:12px 0}.gallery-thumbs{display:flex;gap:8px;justify-content:center;overflow:auto;max-width:100%;padding:7px}.gallery-thumbs button{border:2px solid transparent;background:none;padding:0;cursor:pointer}.gallery-thumbs button[aria-current=true]{border-color:var(--gold)}.gallery-thumbs img{height:56px;width:78px;object-fit:cover;border-radius:4px}@media(max-width:600px){.gallery-overlay{padding:12px}.gallery-frame{gap:4px}.gallery-frame img{max-width:calc(100% - 78px)}.gallery-nav{padding:8px}}
+
+#catalogue { scroll-margin-top: 6rem; }
+.catalogue-projet { max-width: 940px; padding: clamp(1rem, 4vw, 2rem); background: var(--white); border: 1px solid #dce7e5; border-radius: 16px; }
+.catalogue-projet h3 { font-size: clamp(1.35rem, 4vw, 1.8rem); margin: .25rem 0; }
+.catalogue-reference { margin: 0; color: var(--teal); font-weight: 700; }
+.catalogue-details { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 1rem; margin: 1.4rem 0; }
+.catalogue-details > div { background: var(--cream); border-radius: 10px; padding: 1rem; }
+.catalogue-details h4, .catalogue-details p, .catalogue-details dl { margin: 0; }
+.catalogue-details h4 { margin-bottom: .5rem; }
+.catalogue-details dt { font-weight: 700; }
+.catalogue-details dd { margin: 0 0 .5rem; }
+.catalogue-projet .actions { flex-wrap: wrap; }
+.catalogue-appel { margin: 1rem 0 0; }
+.catalogue-appel a { text-decoration: underline; }
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a aria-label="Accueil SHEKINAH CONSTRUCTION" class="brand" href="#accueil"><img alt="Logo ESHECO SARLU" src="logo-esheco.png" style="height:56px;max-width:80px;object-fit:contain"/><span>SHEKINAH CONSTRUCTION<small>SARLU · CONSTRUCTION &amp; INNOVATION</small></span></a><button aria-expanded="false" aria-label="Afficher le menu" class="mobile-toggle" onclick="const l=document.getElementById('navlinks');let o=l.classList.toggle('open');this.setAttribute('aria-expanded',String(o))">☰ Menu</button><nav aria-label="Navigation principale" class="links" id="navlinks"><a href="#apropos">À propos</a><a href="#expertises">Domaines</a><a href="#projets">Réalisations</a><a href="#en-cours">Projets en cours</a><a href="#produits">Produits</a><a href="#equipe">Équipe projet</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap nav"><a aria-label="Accueil SHEKINAH CONSTRUCTION" class="brand" href="#accueil"><img alt="Logo ESHECO SARLU" src="logo-esheco.png" style="height:56px;max-width:80px;object-fit:contain"/><span>SHEKINAH CONSTRUCTION<small>SARLU · CONSTRUCTION &amp; INNOVATION</small></span></a><button aria-expanded="false" aria-label="Afficher le menu" class="mobile-toggle" onclick="const l=document.getElementById('navlinks');let o=l.classList.toggle('open');this.setAttribute('aria-expanded',String(o))">☰ Menu</button><nav aria-label="Navigation principale" class="links" id="navlinks"><a href="#apropos">À propos</a><a href="#expertises">Domaines</a><a href="#projets">Réalisations</a><a href="#catalogue">Catalogue</a><a href="#en-cours">Projets en cours</a><a href="#produits">Produits</a><a href="#equipe">Équipe projet</a><a href="#contact">Contact</a></nav></div></header>
 <main>
 <section class="hero" id="accueil"><div class="wrap hero-inner"><div><div class="eyebrow">Entreprise · RDC</div><h1>Construire aujourd'hui.<br/>Innover pour demain.</h1><p>SHEKINAH CONSTRUCTION SARLU présente sa vision : réunir les métiers de la construction et les initiatives technologiques à impact social.</p><div class="actions"><a class="btn" href="#projets">Découvrir nos projets ↗</a><a class="btn outline" href="#contact">Nous contacter</a></div></div><div aria-label="Illustration graphique de construction et d'innovation" class="visual"><div aria-hidden="true" class="symbol">⌂</div><div><strong>Des solutions concrètes,<br/>une vision durable.</strong><p>Bâtiments &amp; routes • Génie civil • Audit • Innovation</p></div><div class="pills"><span class="pill">RDC</span><span class="pill">Projets annuels</span><span class="pill">SALAMA AI</span></div></div></div></section>
 <section class="section" id="apropos"><div class="wrap split"><div><div class="eyebrow" style="color:var(--teal)">Qui sommes-nous ?</div><h2>Une entreprise tournée vers la réalisation et l'innovation.</h2><p class="intro">SHEKINAH CONSTRUCTION SARLU (ESHECO SARLU) est une entreprise congolaise créée en septembre 2024, intervenant dans la construction, la conception, l’entretien et l’accompagnement technique des projets de génie civil. Elle développe également des activités de fournitures, d’audit financier et d’innovation numérique à impact social.</p></div><div class="panel"><h3>Notre ambition</h3><p>Contribuer à des projets utiles, responsables et adaptés aux besoins locaux, dans les domaines du cadre bâti et de la technologie.</p><div class="check"><b>✓</b><span>Valoriser les compétences et les solutions locales</span></div><div class="check"><b>✓</b><span>Développer des projets avec une vision à long terme</span></div><div class="check"><b>✓</b><span>Favoriser l'innovation au service des communautés</span></div></div></div></section>
@@ -36,6 +50,35 @@
 <article class="card"><div aria-hidden="true" class="icon">🧰</div><h3>Commerce général</h3><p>Commerce général et fourniture de matériels et produits destinés au génie civil.</p></article>
 <article class="card"><div aria-hidden="true" class="icon">💡</div><h3>Projets numériques à impact social</h3><p>Conception et développement d’initiatives numériques, dont SALAMA AI, projet annuel de l’entreprise.</p></article>
 </div></div></section>
+<section class="section alt" id="catalogue" aria-labelledby="catalogue-titre">
+  <div class="wrap">
+    <h2 id="catalogue-titre">Catalogue de projets</h2>
+    <p class="intro">Consultez le détail des projets et contactez ESHECO pour acheter un dossier de plans ou demander un devis de construction.</p>
+    <article class="catalogue-projet" aria-labelledby="esheco-r02">
+      <p class="catalogue-reference">ESHECO-R02 · Résidentiel</p>
+      <h3 id="esheco-r02">Immeuble résidentiel R+2</h3>
+      <p>Immeuble avec un logement d’une chambre et un parking au rez-de-chaussée. Les deux étages reprennent un plan type avec deux chambres, un séjour, une cuisine, une salle de bain et un balcon en façade.</p>
+      <div class="catalogue-details">
+        <div>
+          <h4>Détail des plans</h4>
+          <p>Avant-projet comprenant le rez-de-chaussée, l’étage type et les vues de façades. Les cotes, les surfaces et les pièces remises sont à confirmer avec ESHECO avant l’achat.</p>
+        </div>
+        <div>
+          <h4>Prix et estimation</h4>
+          <dl>
+            <dt>Prix du dossier de plans</dt><dd>Sur demande</dd>
+            <dt>Budget de construction</dt><dd>Sur devis, selon le terrain et le niveau de finition</dd>
+          </dl>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="mailto:eshecosarlu@yahoo.com?subject=ESHECO-R02%20%E2%80%94%20Achat%20des%20plans&amp;body=Bonjour%20ESHECO%2C%0AJe%20souhaite%20conna%C3%AEtre%20le%20prix%20et%20les%20pi%C3%A8ces%20comprises%20dans%20le%20dossier%20de%20plans%20du%20projet%20ESHECO-R02.%0A%0ANom%20%3A%0AT%C3%A9l%C3%A9phone%20%3A%0AVille%20ou%20commune%20du%20terrain%20%3A%0ADimensions%20du%20terrain%20%3A%0A">Acheter les plans</a>
+        <a class="btn outline" href="mailto:eshecosarlu@yahoo.com?subject=ESHECO-R02%20%E2%80%94%20Demande%20de%20devis%20de%20construction&amp;body=Bonjour%20ESHECO%2C%0AJe%20souhaite%20recevoir%20une%20estimation%20pour%20la%20construction%20du%20projet%20ESHECO-R02.%0A%0ANom%20%3A%0AT%C3%A9l%C3%A9phone%20%3A%0AVille%20ou%20commune%20du%20chantier%20%3A%0ADimensions%20du%20terrain%20%3A%0ANiveau%20de%20finition%20souhait%C3%A9%20%3A%0A">Demander un devis de construction</a>
+      </div>
+      <p class="catalogue-appel">Vous pouvez aussi appeler ESHECO au <a href="tel:+243816640512">+243 816 640 512</a> en indiquant la référence ESHECO-R02.</p>
+    </article>
+  </div>
+</section>
 <section class="section" id="projets"><div class="wrap">
 <div class="eyebrow" style="color:var(--teal)">Portfolio</div><h2>Nos références de projets</h2>
 <p class="intro">Découvrez nos 26 autres références de projets : bâtiments, ouvrages civils, aménagements et piscines. Les missions peuvent relever de la conception, de l’exécution, de la coordination ou du contrôle.</p>
