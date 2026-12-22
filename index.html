@@ -37,8 +37,13 @@
 .catalogue-appel a { text-decoration: underline; }
 .catalogue-vues { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: .75rem; }
 .catalogue-vues img { display: block; width: 100%; height: auto; border-radius: 8px; }
-.catalogue-plans { margin: .5rem 0 0; padding-left: 1.2rem; }
-.catalogue-plans a { color: var(--teal); text-decoration: underline; }
+.catalogue-apercus { margin: 1.25rem 0; }
+.catalogue-apercus h4 { margin: 0 0 .7rem; }
+.catalogue-planches { display: grid; gap: 1rem; }
+.catalogue-planches figure { margin: 0; border: 1px solid #dce7e5; border-radius: 10px; background: white; overflow: hidden; }
+.catalogue-planches img { display: block; width: 100%; height: auto; }
+.catalogue-planches figcaption { padding: .6rem 1rem; border-top: 1px solid #dce7e5; }
+.catalogue-planches figcaption a { color: var(--teal); text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -70,11 +75,7 @@
       <div class="catalogue-details">
         <div>
           <h4>Détail des plans</h4>
-          <p>Deux plans cotés sont disponibles au format PDF.</p>
-          <ul class="catalogue-plans">
-            <li><a href="images/catalogue/esheco-r02/rez-de-chaussee.pdf">Ouvrir le plan du rez-de-chaussée (PDF)</a></li>
-            <li><a href="images/catalogue/esheco-r02/etage.pdf">Ouvrir le plan d’étage (PDF)</a></li>
-          </ul>
+          <p>Consultez les deux plans cotés ci-dessous.</p>
         </div>
         <div>
           <h4>Prix et estimation</h4>
@@ -84,6 +85,19 @@
           </dl>
         </div>
       </div>
+      <section class="catalogue-apercus" aria-labelledby="plans-r02">
+        <h4 id="plans-r02">Plans cotés</h4>
+        <div class="catalogue-planches">
+          <figure>
+            <a href="images/catalogue/esheco-r02/rez-de-chaussee.pdf" aria-label="Agrandir le plan Rez-de-chaussée en PDF"><img src="images/catalogue/esheco-r02/plan-rez-de-chaussee.webp" alt="Plan coté — Rez-de-chaussée" width="1400" height="990" loading="lazy" decoding="async"></a>
+            <figcaption>Rez-de-chaussée · <a href="images/catalogue/esheco-r02/rez-de-chaussee.pdf">Agrandir le plan (PDF)</a></figcaption>
+          </figure>
+          <figure>
+            <a href="images/catalogue/esheco-r02/etage.pdf" aria-label="Agrandir le plan Étage en PDF"><img src="images/catalogue/esheco-r02/plan-etage.webp" alt="Plan coté — Étage" width="1400" height="990" loading="lazy" decoding="async"></a>
+            <figcaption>Étage · <a href="images/catalogue/esheco-r02/etage.pdf">Agrandir le plan (PDF)</a></figcaption>
+          </figure>
+        </div>
+      </section>
       <div class="actions">
         <a class="btn" href="mailto:eshecosarlu@yahoo.com?subject=ESHECO-R02%20%E2%80%94%20Achat%20des%20plans&amp;body=Bonjour%20ESHECO%2C%0AJe%20souhaite%20conna%C3%AEtre%20le%20prix%20et%20les%20pi%C3%A8ces%20comprises%20dans%20le%20dossier%20de%20plans%20du%20projet%20ESHECO-R02.%0A%0ANom%20%3A%0AT%C3%A9l%C3%A9phone%20%3A%0AVille%20ou%20commune%20du%20terrain%20%3A%0ADimensions%20du%20terrain%20%3A%0A">Acheter les plans</a>
         <a class="btn outline" href="mailto:eshecosarlu@yahoo.com?subject=ESHECO-R02%20%E2%80%94%20Demande%20de%20devis%20de%20construction&amp;body=Bonjour%20ESHECO%2C%0AJe%20souhaite%20recevoir%20une%20estimation%20pour%20la%20construction%20du%20projet%20ESHECO-R02.%0A%0ANom%20%3A%0AT%C3%A9l%C3%A9phone%20%3A%0AVille%20ou%20commune%20du%20chantier%20%3A%0ADimensions%20du%20terrain%20%3A%0ANiveau%20de%20finition%20souhait%C3%A9%20%3A%0A">Demander un devis de construction</a>
